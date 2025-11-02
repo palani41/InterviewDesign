@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>YAY! It's BOGO</h1>
+    </div>
+
+    <div class="option-card" data-option="1" data-price="10.00" data-units="1">
+        <div class="option-header">
+            <div class="option-left">
+                <div class="radio-btn"></div>
+                <div class="option-title">
+                    <span class="unit-text">1 Unit</span>
+                    <span class="discount-badge">10% Off</span>
+                    <span class="standard-price">Standard Price</span>
+                </div>
+            </div>
+            <div class="option-right">
+                <div class="price">$10.00 USD</div>
+                <div class="original-price">$24.00 USD</div>
+            </div>
+        </div>
+        <div class="variant-section">
+            <div class="variant-row">
+                <div class="variant-label">#1</div>
+                <div class="variant-group">
+                    <div class="variant-title">Size</div>
+                    <select class="size-select" data-item="1">
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                    </select>
+                </div>
+                <div class="variant-group">
+                    <div class="variant-title">Colour</div>
+                    <select class="color-select" data-item="1">
+                        <option value="Black">Black</option>
+                        <option value="White">White</option>
+                        <option value="Red">Red</option>
+                        <option value="Blue">Blue</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="option-card selected popular" data-option="2" data-price="18.00" data-units="2">
+        <div class="popular-badge">MOST POPULAR</div>
+        <div class="option-header">
+            <div class="option-left">
+                <div class="radio-btn"></div>
+                <div class="option-title">
+                    <span class="unit-text">2 Unit</span>
+                    <span class="discount-badge">20% Off</span>
+                </div>
+            </div>
+            <div class="option-right">
+                <div class="price">$18.00 USD</div>
+                <div class="original-price">$24.00 USD</div>
+            </div>
+        </div>
+        <div class="variant-section">
+            <div class="variant-row">
+                <div class="variant-label">#1</div>
+                <div class="variant-group">
+                    <div class="variant-title">Size</div>
+                    <select class="size-select" data-item="1">
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                    </select>
+                </div>
+                <div class="variant-group">
+                    <div class="variant-title">Colour</div>
+                    <select class="color-select" data-item="1">
+                        <option value="Black">Black</option>
+                        <option value="White">White</option>
+                        <option value="Red">Red</option>
+                        <option value="Blue">Blue</option>
+                    </select>
+                </div>
+            </div>
+            <div class="variant-row">
+                <div class="variant-label">#2</div>
+                <div class="variant-group">
+                    <div class="variant-title">Size</div>
+                    <select class="size-select" data-item="2">
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                    </select>
+                </div>
+                <div class="variant-group">
+                    <div class="variant-title">Colour</div>
+                    <select class="color-select" data-item="2">
+                        <option value="Colour" disabled selected>Colour</option>
+                        <option value="Black">Black</option>
+                        <option value="White">White</option>
+                        <option value="Red">Red</option>
+                        <option value="Blue">Blue</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="option-card" data-option="3" data-price="24.00" data-units="3">
+        <div class="option-header">
+            <div class="option-left">
+                <div class="radio-btn"></div>
+                <div class="option-title">
+                    <span class="unit-text">3 Unit</span>
+                    <span class="discount-badge">30% Off</span>
+                </div>
+            </div>
+            <div class="option-right">
+                <div class="price">$24.00 USD</div>
+                <div class="original-price">$24.00 USD</div>
+            </div>
+        </div>
+        <div class="variant-section">
+            <div class="variant-row">
+                <div class="variant-label">#1</div>
+                <div class="variant-group">
+                    <div class="variant-title">Size</div>
+                    <select class="size-select" data-item="1">
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                    </select>
+                </div>
+                <div class="variant-group">
+                    <div class="variant-title">Colour</div>
+                    <select class="color-select" data-item="1">
+                        <option value="Black">Black</option>
+                        <option value="White">White</option>
+                        <option value="Red">Red</option>
+                        <option value="Blue">Blue</option>
+                    </select>
+                </div>
+            </div>
+            <div class="variant-row">
+                <div class="variant-label">#2</div>
+                <div class="variant-group">
+                    <div class="variant-title">Size</div>
+                    <select class="size-select" data-item="2">
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                    </select>
+                </div>
+                <div class="variant-group">
+                    <div class="variant-title">Colour</div>
+                    <select class="color-select" data-item="2">
+                        <option value="Colour" disabled selected>Colour</option>
+                        <option value="Black">Black</option>
+                        <option value="White">White</option>
+                        <option value="Red">Red</option>
+                        <option value="Blue">Blue</option>
+                    </select>
+                </div>
+            </div>
+            <div class="variant-row">
+                <div class="variant-label">#3</div>
+                <div class="variant-group">
+                    <div class="variant-title">Size</div>
+                    <select class="size-select" data-item="3">
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                    </select>
+                </div>
+                <div class="variant-group">
+                    <div class="variant-title">Colour</div>
+                    <select class="color-select" data-item="3">
+                        <option value="Colour" disabled selected>Colour</option>
+                        <option value="Black">Black</option>
+                        <option value="White">White</option>
+                        <option value="Red">Red</option>
+                        <option value="Blue">Blue</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="free-delivery">Free Delivery</div>
+        <div class="total">Total : <span id="totalPrice">$18.00 USD</span></div>
+    </div>
+
+    <button class="add-to-cart-btn">
+        <span style="font-size: 1.5rem;">+</span>
+        <span>Add to Cart</span>
+    </button>
+
+    <div class="powered-by">@ Powered by Pumper</div>
+
+    <script>
+        const optionCards = document.querySelectorAll('.option-card');
+        const totalPriceEl = document.getElementById('totalPrice');
+        const addToCartBtn = document.querySelector('.add-to-cart-btn');
+
+        optionCards.forEach(card => {
+            card.addEventListener('click', function(e) {
+                if (e.target.tagName === 'SELECT') return;
+                
+                optionCards.forEach(c => c.classList.remove('selected'));
+                this.classList.add('selected');
+                
+                const price = this.dataset.price;
+                totalPriceEl.textContent = `$${price} USD`;
+            });
+        });
+
+        addToCartBtn.addEventListener('click', function() {
+            const selectedCard = document.querySelector('.option-card.selected');
+            const option = selectedCard.dataset.option;
+            const units = selectedCard.dataset.units;
+            const price = selectedCard.dataset.price;
+            
+            let message = `Added to cart:\n${selectedCard.querySelector('.unit-text').textContent}\nPrice: $${price} USD\n`;
+            
+            const sizeSelects = selectedCard.querySelectorAll('.size-select');
+            const colorSelects = selectedCard.querySelectorAll('.color-select');
+            
+            for (let i = 0; i < units; i++) {
+                const size = sizeSelects[i].value;
+                const color = colorSelects[i].value;
+                message += `\nItem #${i + 1}: Size ${size}, Color ${color}`;
+            }
+            
+            alert(message);
+        });
+
+        const selects = document.querySelectorAll('select');
+        selects.forEach(select => {
+            select.addEventListener('click', function(e) {
+                e.stopPropagation();
+            });
+        });
+    </script>
+</body>
+</html>

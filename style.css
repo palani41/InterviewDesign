@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: #f5f5f5;
+    padding: 20px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.header::before,
+.header::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #ddd;
+}
+
+h1 {
+    color: #ff6b8a;
+    font-size: 2rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.option-card {
+    background: white;
+    border: 3px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 25px 30px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: visible;
+    margin-top: 20px;
+}
+
+.option-card:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.option-card.selected {
+    border-color: #ff6b8a;
+}
+
+.option-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.option-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.radio-btn {
+    width: 24px;
+    height: 24px;
+    border: 2px solid #ddd;
+    border-radius: 50%;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.option-card.selected .radio-btn {
+    border-color: #ff6b8a;
+}
+
+.option-card.selected .radio-btn::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 12px;
+    height: 12px;
+    background: #ff6b8a;
+    border-radius: 50%;
+}
+
+.option-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.unit-text {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.discount-badge {
+    background: #ff6b8a;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.standard-price {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+.popular-badge {
+    position: absolute;
+    top: -18px;
+    right: 30px;
+    background: #ff6b8a;
+    color: white;
+    padding: 8px 25px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    z-index: 10;
+}
+
+.option-right {
+    text-align: right;
+}
+
+.price {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.original-price {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 1rem;
+}
+
+.variant-section {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.option-card.selected .variant-section {
+    max-height: 500px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.variant-row {
+    display: grid;
+    grid-template-columns: 60px 1fr 1fr;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.variant-label {
+    font-weight: 600;
+    color: #666;
+}
+
+.variant-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.variant-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #333;
+    padding: 3px 8px;
+    background: #fff;
+    border: 2px solid #ff6b8a;
+    display: inline-block;
+    align-self: flex-start;
+}
+
+select {
+    width: 100%;
+    padding: 10px 15px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    background: white;
+    cursor: pointer;
+    color: #333;
+}
+
+select:focus {
+    outline: none;
+    border-color: #ff6b8a;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 0 20px;
+}
+
+.free-delivery {
+    color: #ff6b8a;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.total {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.add-to-cart-btn {
+    width: 100%;
+    background: #ff6b8a;
+    color: white;
+    border: none;
+    padding: 18px;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: background 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+    background: #ff5577;
+}
+
+.powered-by {
+    text-align: right;
+    color: #999;
+    font-size: 0.95rem;
+    font-style: italic;
+    margin-top: 15px;
+}
